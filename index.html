@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Spyfall - One Device</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kodchasan:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Spyfall</h1>
+
+    <div id="setup">
+        <input id="playerCount" type="number" placeholder="จำนวนผู้เล่นทั้งหมด ( รวมspy )"> <br>
+        <input id="spyCount" type="number" placeholder="จำนวน Spy"><br>
+        <input id="location" placeholder="สถานที่"><br>
+        <textarea id="roles" placeholder="บทบาท (คั่นด้วย ,)"></textarea>
+        <button class="startSetup" id="startSetup">
+            เริ่มเกม
+        <div class="icon">
+            <svg height="24" width="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z" fill="currentColor"></path>
+            </svg>
+        </div>
+        </button>
+        <p id="error" style="color:red;"></p>
+    </div>
+
+    <div id="cardScreen" class="hidden">
+        <h2 id="playerTurn"></h2>
+        <button id="openCard">เปิดการ์ด</button>
+        <div id="cardResult" class="hidden"></div>
+        <button id="confirmCard" class="hidden">ยืนยัน</button>
+    </div>
+
+    <div id="readyScreen" class="hidden">
+        <h2>แจกการ์ดครบแล้ว</h2>
+        <p>เริ่มจับเวลาและเล่นเกมได้</p>
+    </div>
+
+</body>
+<script src="main.js"></script>
+</html>

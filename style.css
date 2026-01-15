@@ -1,0 +1,168 @@
+.kodchasan-extralight {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.kodchasan-light {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.kodchasan-regular {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.kodchasan-medium {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.kodchasan-semibold {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.kodchasan-bold {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.kodchasan-extralight-italic {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.kodchasan-light-italic {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.kodchasan-regular-italic {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.kodchasan-medium-italic {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.kodchasan-semibold-italic {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.kodchasan-bold-italic {
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+body {
+    font-family: kodchasan; text-align: center; padding: 20px;
+    color: #797979;
+    background-color: #cccccc;
+}
+
+.hidden { 
+    display: none;
+}
+
+button { 
+    padding: 10px 16px;
+    margin: auto;
+    display: block;
+    background: #e6c9c5;
+    color: white;
+    font-family: inherit;
+    padding: 0.35em;
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 0.9em;
+    border: none;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    height: 2.8em;
+    cursor: pointer;
+    box-shadow: 1px 3px 10px #797979;
+}
+
+.startSetup {
+    background: #fce5a2;
+    color: white;
+    box-shadow: 1px 3px 10px #797979;
+    font-family: inherit;
+    padding: 0.35em;
+    padding-left: 1.2em;
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 0.9em;
+    border: none;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    height: 2.8em;
+    padding-right: 3.3em;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.startSetup .icon {
+    background: white;
+    margin-left: 1em;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.2em;
+    width: 2.2em;
+    border-radius: 0.7em;
+    right: 0.3em;
+    transition: all 0.3s;
+}
+
+.startSetup:hover .icon {
+    width: calc(100% - 0.6em);
+}
+
+.startSetup .icon svg {
+    width: 1.1em;
+    transition: transform 0.3s;
+    color: #fce5a2;
+}
+
+.startSetup:hover .icon svg {
+    transform: translateX(0.1em);
+}
+
+.startSetup:active .icon {
+    transform: scale(0.95);
+}
+
+input, textarea { 
+    font-family: kodchasan;
+    width: 50%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 0.9em;
+    border: none;
+    box-shadow: 1px 3px 10px #797979;
+}
